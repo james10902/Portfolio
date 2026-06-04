@@ -15,6 +15,9 @@ import { personalInfo } from '@/data/portfolio'
 import { cn } from '@/lib/utils'
 import { GitHubIcon, LinkedInIcon } from '@/components/ui/Icons'
 
+// Replace with your actual Formspree form ID from https://formspree.io
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mojzqoyb'
+
 type FormState = 'idle' | 'sending' | 'success' | 'error'
 
 interface ContactFormData {
@@ -60,7 +63,7 @@ export default function Contact() {
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target
     setFormData((prev) => ({ ...prev, [name]: value }))
-    if (errors[name as keyof FormData]) {
+    if (errors[name as keyof ContactFormData]) {
       setErrors((prev) => ({ ...prev, [name]: undefined }))
     }
   }
@@ -71,19 +74,26 @@ export default function Contact() {
 
     setFormState('sending')
     try {
-      const res = await fetch('/api/contact', {
+      const res = await fetch(FORMSPREE_ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          subject: formData.subject,
+          message: formData.message,
+        }),
       })
 
-      if (!res.ok) {
-        const data = await res.json()
-        throw new Error(data.error || 'Failed to send message')
+      if (res.ok) {
+        setFormState('success')
+        setFormData({ name: '', email: '', subject: '', message: '' })
+      } else {
+        throw new Error('Failed to send message')
       }
-
-      setFormState('success')
-      setFormData({ name: '', email: '', subject: '', message: '' })
     } catch {
       setFormState('error')
     }
