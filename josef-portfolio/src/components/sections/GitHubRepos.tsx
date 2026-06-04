@@ -136,6 +136,7 @@ export default function GitHubRepos() {
         const res = await fetch('/api/github')
         if (!res.ok) throw new Error(`Failed to load repos: ${res.status}`)
         const data: GitHubRepo[] = await res.json()
+        setRepos(data)
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Failed to load repos')
       } finally {
