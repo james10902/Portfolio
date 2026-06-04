@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd josef-portfolio && npm run build",
+  "devCommand": "cd josef-portfolio && npm run dev",
+  "installCommand": "cd josef-portfolio && npm install",
+  "framework": "nextjs",
+  "outputDirectory": "josef-portfolio/.next"
+}
