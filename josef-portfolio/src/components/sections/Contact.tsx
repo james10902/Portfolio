@@ -402,7 +402,7 @@ export default function Contact() {
                     </motion.button>
 
                     <p className="text-text-muted text-xs text-center font-mono">
-                      // I typically respond within 24 hours
+                      {'//'} I typically respond within 24 hours
                     </p>
                   </motion.form>
                 )}

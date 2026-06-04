@@ -64,7 +64,7 @@ export default function Experience() {
           className="mt-8 text-center"
         >
           <p className="text-text-muted text-sm font-mono">
-            // Currently completing BSc Computing at UNAM — available for opportunities
+            {'//'} Currently completing BSc Computing at UNAM — available for opportunities
           </p>
         </motion.div>
       </div>

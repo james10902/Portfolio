@@ -92,7 +92,7 @@ export default function TechStack() {
               transition={{ duration: 0.2 }}
               className="text-center text-text-muted text-sm font-mono mb-8"
             >
-              // {categoryDescriptions[activeCategory as SkillCategory]}
+              {'//'} {categoryDescriptions[activeCategory as SkillCategory]}
             </motion.p>
           )}
         </AnimatePresence>

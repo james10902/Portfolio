@@ -68,7 +68,7 @@ export default function ResumeDownload() {
             </motion.a>
 
             <p className="text-text-muted text-xs font-mono">
-              // PDF format · Updated {new Date().getFullYear()}
+              {'//'} PDF format · Updated {new Date().getFullYear()}
             </p>
           </motion.div>
 

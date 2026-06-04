@@ -74,7 +74,7 @@ export default function About() {
               {/* Caption */}
               <div className="absolute bottom-4 left-4 right-4">
                 <p className="text-text-secondary text-xs font-mono bg-background/60 backdrop-blur-sm rounded-lg px-3 py-2 border border-border/50">
-                  // I code anywhere ideas strike
+                  {'//'} I code anywhere ideas strike
                 </p>
               </div>
             </div>
@@ -91,7 +91,7 @@ export default function About() {
               <div className="absolute inset-0 bg-gradient-to-t from-background/30 to-transparent" />
               <div className="absolute bottom-4 left-4 right-4">
                 <p className="text-text-secondary text-xs font-mono bg-background/60 backdrop-blur-sm rounded-lg px-3 py-2 border border-border/50">
-                  // Precision in every detail
+                  {'//'} Precision in every detail
                 </p>
               </div>
             </div>
@@ -145,11 +145,11 @@ export default function About() {
               transition={{ duration: 0.5, delay: 0.4 }}
               className="mt-6 p-5 bg-card border border-border rounded-xl font-mono text-sm space-y-2"
             >
-              <p className="text-text-muted">// Quick facts</p>
-              <p><span className="text-accent">const</span> <span className="text-blue-400">university</span> = <span className="text-amber-400">"UNAM — BSc Computing"</span></p>
-              <p><span className="text-accent">const</span> <span className="text-blue-400">aiSystem</span> = <span className="text-amber-400">"J.A.R.V.I.S. AI Assistant"</span></p>
-              <p><span className="text-accent">const</span> <span className="text-blue-400">location</span> = <span className="text-amber-400">"Windhoek, Namibia 🇳🇦"</span></p>
-              <p><span className="text-accent">const</span> <span className="text-blue-400">available</span> = <span className="text-emerald-400">true</span></p>
+              <p className="text-text-muted">{'//'} Quick facts</p>
+              <p><span className="text-accent">const</span> <span className="text-blue-400"> university</span> = <span className="text-amber-400">&quot;UNAM — BSc Computing&quot;</span></p>
+              <p><span className="text-accent">const</span> <span className="text-blue-400"> aiSystem</span> = <span className="text-amber-400">&quot;J.A.R.V.I.S. AI Assistant&quot;</span></p>
+              <p><span className="text-accent">const</span> <span className="text-blue-400"> location</span> = <span className="text-amber-400">&quot;Windhoek, Namibia 🇳🇦&quot;</span></p>
+              <p><span className="text-accent">const</span> <span className="text-blue-400"> available</span> = <span className="text-emerald-400">true</span></p>
             </motion.div>
           </motion.div>
         </div>
